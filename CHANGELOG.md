@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- orjson is no longer a dependency; nothing imported it.
+- Runtime floors raised: `lib_shopware6_api_base>=6.1.3` and `lib_log_rich>=8.3.1`, the releases
+  without orjson.
+
 ### Fixed
 
 - The test suite no longer reads the app and host configuration layers of the machine it runs on. An
